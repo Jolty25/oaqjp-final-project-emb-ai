@@ -21,4 +21,4 @@ class TestEmotionDetector(unittest.TestCase):
 
 
 if __name__ == '__main__':
-    unittest.main()ok
+    unittest.main()
